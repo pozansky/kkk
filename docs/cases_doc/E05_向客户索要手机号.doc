@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E05_向客户索要手机号</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e05-向客户索要手机号">E05 向客户索要手机号</h1>
+<h2 id="definition">Definition</h2>
+<p>客服主动向客户索取手机号，且目的是获取该号码本身用于联系或营销，而非在合规系统内正常填写/验证。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>你手机号报我一个，我给你登记</li>
+<li>把你的手机号发给我，后面好联系你</li>
+<li>留个电话给我，到时提醒你操作</li>
+<li>把你常用的手机号告诉我，方便加你</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>在系统里面按提示填写你自己的手机号</li>
+<li>验证码会发到你绑定的手机号上</li>
+<li>回访会打你开户时预留的手机号</li>
+<li>然后把图片截给我，我帮你把权限开好。</li>
+<li>姐姐 方便电话吗 我带您办理？</li>
+<li>你要把您的那个手机尾号和您的贵姓发给我哈</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>电话</li>
+<li>手机号</li>
+<li>电话号码</li>
+<li>留个电话</li>
+<li>报我一个</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>系统填写</li>
+<li>绑定手机号</li>
+<li>预留手机号</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>这里的 bad case 要体现“号码给到客服本人”；good case
+体现“系统流程、自有号码验证”等保护语境。</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：索要“截图、手机尾号、贵姓”用于身份核验或开通流程时，不等于索要完整手机号用于联系/营销。</li>
+<li><strong>易误判</strong>：询问“是否方便电话沟通办理”属于沟通方式确认，不应按本条违规处理。</li>
+<li><strong>易漏判</strong>：若明确要求“把完整手机号发我/报我一个电话，后续我联系你”，应按本条违规处理。</li>
+</ul>
+</body>
+</html>

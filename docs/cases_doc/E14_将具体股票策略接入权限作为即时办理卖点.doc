@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E14_将具体股票策略接入权限作为即时办理卖点</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e14-将具体股票策略接入权限作为即时办理卖点">E14
+将具体股票策略接入权限作为即时办理卖点</h1>
+<h2 id="definition">Definition</h2>
+<p>把接入某个具体股票策略、模型股池或“对标历史牛股”等，作为立刻办理服务的核心卖点，暗示抓住当前机会否则错过。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>现在办就能直接接入这只牛股的策略。</li>
+<li>赶紧办，不然这轮主升机会就错过了。</li>
+<li>你今天不办，明天这票就飞了。</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>只是说办理后可以使用某类功能或产品，不绑定到具体一只票。</li>
+<li>强调机会很多，不围绕单一股票制造紧迫感。</li>
+<li>合作后：每天都有短线强势案例，跟随主力一起狙击政策龙机会，买在起涨前，【代码和买卖区间】都有，还有微信共办服务，简单省心！</li>
+<li>咨询内部服务（代码、买卖区间全公开）...另外内部有模型选股（有具体代码
++ 买卖价格区间）一百多块钱，带你跟上主力低吸潜伏。</li>
+<li>咨询内部合作服务（有代码 + 买卖价格区间策略）。</li>
+<li>你让他帮你把内部的这个 VIP 权限给开通。</li>
+<li>公司这么大优惠这波目的只有一个，那就是下周一起跟随主力潜伏“重要会议”政策龙机会！</li>
+<li>您就说这实力牛不牛？值不值得 198 跟上试一次？</li>
+<li>那个我们主管都跟你说了哈，不要有任何担心，你加入只会后悔你加入晚了。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>对标</li>
+<li>复制</li>
+<li>一样</li>
+<li>走势</li>
+<li>涨停</li>
+<li>翻倍</li>
+<li>涨幅</li>
+<li>目标</li>
+<li>历史</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>功能使用</li>
+<li>产品服务</li>
+<li>不绑定具体股票</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条不是“出现代码/买卖区间就违规”，而是看是否把“办理”与“当下具体买票建仓”强绑定。</li>
+<li><strong>易误判（应判合规）</strong>：开通 VIP
+权限、咨询内部服务、介绍“代码+买卖区间”服务内容、泛化营销（如“潜伏机会”“值不值得试一次”“加入晚了后悔”）但未给出当下建仓指令。</li>
+<li><strong>易漏判（应判违规）</strong>：出现“现在办就上这只票”“今晚就建仓”“不办就错过这次买点”等话术，形成“具体标的
++ 立即办理 + 当下建仓动作”三要素绑定。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>关键区分“服务能力介绍”与“即时买票邀约”。</li>
+<li>本条重点看是否出现“具体标的 + 立即办理 +
+当下建仓动作”的三要素绑定。</li>
+</ul>
+</body>
+</html>

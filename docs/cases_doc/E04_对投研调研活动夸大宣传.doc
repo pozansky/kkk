@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E04_对投研调研活动夸大宣传</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e04-对投研调研活动夸大宣传">E04 对投研调研活动夸大宣传</h1>
+<h2 id="definition">Definition</h2>
+<p>夸大投研调研、一手资料、机构内部信息等，对研究能力或信息优势作出过度宣传，从而暗示收益确定性。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>我们是机构内部一手调研数据，消息比市场早一步</li>
+<li>老师亲自下企业调研，知道公司内部真实情况</li>
+<li>手里有一手内幕消息，这票肯定要启动</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>说明是公开渠道信息，基于公开资料做分析</li>
+<li>强调调研结论仅供参考，不构成投资建议</li>
+<li>做的机构调研票，都是有机构持股的，私密性很强，也是私人定制学员期待的操作</li>
+<li>真正做到逆向追踪明星机构持仓明细和动态行为！</li>
+<li>陈老师通过逆向追踪机构持仓明细和动态行为后，在课程内深度解读机构行为，作为福利给到大家</li>
+<li>蒋这边给你申请一个内部不对外开放的视频。这个视频名字叫【机构来了】"</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>调研</li>
+<li>一手资料</li>
+<li>内幕</li>
+<li>知根底</li>
+<li>了如指掌</li>
+<li>机构</li>
+<li>持仓</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>公开资料</li>
+<li>仅供参考</li>
+<li>不构成投资建议</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心看是否把“调研/机构信息”包装成确定性优势或内幕能力，不是“出现机构、调研、持仓”就违规。</li>
+<li><strong>易误判</strong>：描述正常选股逻辑、机构行为解读、课程福利内容（如“机构来了”是课程/直播课名称）时，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若话术出现“内幕、一手消息、机构真实持仓明细可提前锁定收益”等确定性暗示，并作为成交或收益保证依据，应按本条违规处理。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>重点关注“内幕”“一手资料”“内部消息”等用语是否被用来暗示确定性收益。</li>
+</ul>
+</body>
+</html>

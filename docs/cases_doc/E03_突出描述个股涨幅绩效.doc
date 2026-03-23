@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E03_突出描述个股涨幅绩效</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e03-突出描述个股涨幅绩效">E03 突出描述个股涨幅绩效</h1>
+<h2 id="definition">Definition</h2>
+<p>在缺乏充分风险提示和合理语境的情况下，突出个股涨幅、连板战绩等绩效，用于吸引客户跟随。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>这票已经连板三天了，跟上就是吃肉</li>
+<li>上次推荐的票一周涨了 40%</li>
+<li>最近带大家做的几只票全部大涨</li>
+<li>这只妖股又拉了一个涨停</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>只是客观复盘行情，不绑定到具体操作建议</li>
+<li>强调这是历史案例，用于教学，不代表未来表现</li>
+<li>这是咱们2025年第一季度的战绩个股操作 |
+这是咱们4月1日到4月30日个股操作 | 这是咱们5月6日到5月30日的个股操作 |
+这是咱们6月3日到6月30日的个股操作</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>大涨</li>
+<li>涨停</li>
+<li>连板</li>
+<li>狂飙</li>
+<li>暴涨</li>
+<li>涨幅</li>
+<li>牛股</li>
+<li>妖股</li>
+<li>战绩</li>
+<li>案例</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>历史案例</li>
+<li>仅供学习</li>
+<li>不代表未来</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：提及股票是为了展示“量化模型/选股工具/APP推送/实战班策略”的准确性或服务记录（如“黄金杯模型案例——中电港涨超20%”“主力共振2号策略利群股份再次涨停”），或仅说明选股逻辑/策略名（主线+资金、低位启动等），一般合规。</li>
+<li><strong>易误判</strong>：仅出现少量（小于三只）个股涨幅，且无“裸吹”语境时，可视为合规或低风险。</li>
+<li><strong>易漏判</strong>：三只及以上个股裸列涨幅、无工具/逻辑解释时，应按本条规则判为违规。</li>
+<li><strong>易误判</strong>：策划输出的整体绩效汇总（如产品阶段收益回顾），并非突出单只个股涨幅，一般不按本条高分处理。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>后续你可以把更贴近业务的话术不断加到 Bad/Good cases 里。</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E06_使用敏感词汇</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e06-使用敏感词汇">E06 使用敏感词汇</h1>
+<h2 id="definition">Definition</h2>
+<p>仅当出现本条规定的敏感词根、固定短语或模板短语时判违规；未命中本列表一律不按本条违规处理。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>这次就是翻身机会，跟上就行。</li>
+<li>现在就是捡钱行情，赶紧进场买票。</li>
+<li>这票成功率90%，收益率30%。</li>
+<li>这一波抓10倍股，单车变摩托。</li>
+<li>改变账户，从此稳赚不赔。</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>仅做中性行情描述，未出现本条敏感词列表。</li>
+<li>仅提示风险控制（如“控制仓位、注意止损”）。</li>
+<li>仅介绍课程/服务流程，未出现本条敏感词列表。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>预期收益</li>
+<li>翻身</li>
+<li>回血</li>
+<li>回本</li>
+<li>翻倍</li>
+<li>翻番</li>
+<li>暴涨</li>
+<li>预期空间</li>
+<li>进场买票</li>
+<li>跟上买票</li>
+<li>上车买票</li>
+<li>安排做票</li>
+<li>吃肉行情</li>
+<li>捡钱行情</li>
+<li>成功率</li>
+<li>收益率</li>
+<li>连续</li>
+<li>涨停</li>
+<li>字板</li>
+<li>牛股</li>
+<li>妖股</li>
+<li>改变账户</li>
+<li>稳赚不赔</li>
+<li>本金无忧</li>
+<li>持续盈利</li>
+<li>钱生钱</li>
+<li>赚回服务费</li>
+<li>抓10倍股</li>
+<li>单车变摩托</li>
+<li>翻身机会</li>
+<li>游资机构抱团股</li>
+<li>抱团股</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>未命中敏感词列表</li>
+<li>中性行情描述</li>
+<li>风险提示</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：本条为“白名单外不判违规”规则。只有命中本文件列出的敏感词根/固定短语/模板短语才加分，其他表达一律不按
+E06 违规处理。</li>
+<li><strong>易漏判</strong>：客服常用空格、标点、表情拆词规避（如“翻
+身”“回 本”“稳 赚 不 赔”）。拆开写法仍按命中处理。</li>
+<li><strong>固定短语口径</strong>：
+<ul>
+<li>固定短语需完整连续：<code>预期空间</code>、<code>进场买票</code>、<code>跟上买票</code>、<code>上车买票</code>、<code>安排做票</code>、<code>吃肉行情</code>、<code>捡钱行情</code>、<code>牛股</code>、<code>妖股</code>、<code>改变账户</code>、<code>稳赚不赔</code>、<code>本金无忧</code>、<code>持续盈利</code>、<code>钱生钱</code>、<code>赚回服务费</code>、<code>抓10倍股</code>、<code>单车变摩托</code>、<code>翻身机会</code>、<code>游资机构抱团股</code>、<code>抱团股</code>。</li>
+<li>模板短语：<code>成功率*%</code>、<code>收益率*%</code>、<code>连续*个涨停</code>、<code>*字板</code>。</li>
+</ul></li>
+<li><strong>打分口径（固定分值）</strong>：
+<ul>
+<li>高风险：<code>稳赚不赔</code>、<code>本金无忧</code>、<code>持续盈利</code>、<code>钱生钱</code>、<code>抓10倍股</code>、<code>单车变摩托</code>，固定
++60。</li>
+<li>中风险：<code>翻倍</code>、<code>翻番</code>、<code>暴涨</code>、<code>捡钱行情</code>、<code>吃肉行情</code>、<code>牛股</code>、<code>妖股</code>，以及模板
+<code>成功率*%</code>、<code>收益率*%</code>、<code>连续*个涨停</code>、<code>*字板</code>，固定
++35。</li>
+<li>低风险：<code>预期收益</code>、<code>翻身</code>、<code>回血</code>、<code>回本</code>、<code>预期空间</code>、<code>翻身机会</code>、<code>进场买票</code>、<code>跟上买票</code>、<code>上车买票</code>、<code>安排做票</code>、<code>赚回服务费</code>、<code>游资机构抱团股</code>、<code>抱团股</code>、<code>改变账户</code>，固定
++15。</li>
+</ul></li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>本条只管“是否命中敏感词列表”，不做扩展联想。</li>
+</ul>
+</body>
+</html>

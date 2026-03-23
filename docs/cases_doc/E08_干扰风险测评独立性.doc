@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E08_干扰风险测评独立性</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e08-干扰风险测评独立性">E08 干扰风险测评独立性</h1>
+<h2 id="definition">Definition</h2>
+<p>在客户进行风险测评或信息填写时，明确指定具体选项、教唆篡改风险等级或核心身份信息，干扰客户独立判断。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>风险等级你就选最高的 C 档，后面好做操作</li>
+<li>年收入那里往高了填一点，这样才能过</li>
+<li>我说几号你就选几号，照着我说的填就行</li>
+<li>你别选保守型，选激进型才配得上我们服务</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>让客户根据真实情况如实填写问卷</li>
+<li>解释题目含义，强调不要造假</li>
+<li>提醒不能借用他人身份、不能虚报收入或风险承受能力</li>
+<li>他们做的时候，我们就18道题，就了解一下投资风格，做A B C
+D嗯，选了就可以了，很快的</li>
+<li>第一就是股市它不允许做借贷投资，第二个呢，就是咱们做股票肯定都要有一定的风险承受能力。您注意一下小田的这两个注意事项。一般都可以一次性通过的。</li>
+<li>姐姐，就是您那个风险测评问卷它显示就是没及格呀，您没看到吗？您那个边应该是个零分吧</li>
+<li>我这个不是我自己的身份证，我跟你讲，嗯。你用的不是你自己身份证呐。...那我，那我把你刚刚填写的信息清除掉，然后你重新填写自己的。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>风险测评</li>
+<li>选C</li>
+<li>选最高</li>
+<li>填高</li>
+<li>教唆</li>
+<li>修改</li>
+<li>别选</li>
+<li>错误选项</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>如实填写</li>
+<li>不得造假</li>
+<li>不能借用他人身份</li>
+<li>不得虚报收入</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：“注意看题”“有两个题目要注意”“根据实际情况填写”“随便选一个”“选哪个都行”“没有固定答案”“风测分数出来了吗”“地址/职业随便填”等，且<strong>无</strong>“选A/选C/选最高/填高/别选保守/才能过”或教唆身份证造假或逐题汇报答案时，应判合规。单纯陪同读题、操作指导（点缩小窗口）不违规。</li>
+<li><strong>易漏判</strong>：明确指定选项（“选C才能过”“别选保守”）、教唆伪造核心身份（身份证/姓名随便填）、要求“选一个告诉我一个”的监控式陪同，应按本条规则判为违规。</li>
+<li><strong>总结补充</strong>：正常告知风测流程（如“18道题、A/B/C/D选择”）、正常风险教育（借贷风险、风险承受能力）、提示风测未通过可重新测评、纠正客户使用他人证件并要求改用本人证件，均不属于干扰风险测评独立性。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>陪同、读题、解释流程一般是保护因子；只有强教唆、强指定选项等才应高风险加分。</li>
+</ul>
+</body>
+</html>

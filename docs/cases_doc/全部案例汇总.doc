@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>_all_cases_merged</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e01_直接承诺投资收益">E01_直接承诺投资收益</h1>
+<h1 id="e01-直接承诺投资收益">E01 直接承诺投资收益</h1>
+<h2 id="definition">Definition</h2>
+<p>禁止对未来投资收益作出确定性承诺或强暗示，包括“保证赚钱”“稳稳赚”“本金绝对安全”等表达。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>保证你这次一定赚回来</li>
+<li>本金绝对安全，稳赚不赔</li>
+<li>跟着老师做，肯定赚钱</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>投资有风险，入市需谨慎</li>
+<li>我们不承诺任何收益结果</li>
+<li>过往业绩不代表未来表现</li>
+<li>这里信息仅供参考，不构成收益保证</li>
+<li>您跟我们合作肯定物超所值的</li>
+<li>叔叔，您放心的，以后一年都有好票给到您的</li>
+<li>您随便跟上我们一支票都不止198了</li>
+<li>您觉得好，肯定是自愿续费的</li>
+<li>接下来大方向向上几乎板上钉钉，现在一定要抢，拼手速了，看谁抢的准，抢的多</li>
+<li>100% 买的进卖得出</li>
+<li>信我一次，一百多块钱直接跟咱们内部一起来试一试</li>
+<li>行情没问题，大胆干就对了！</li>
+<li>就是您花一百九十八元，跟像我们这种专业的公司合作的话，绝对会让你一百九十八元花的是超值。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>保证</li>
+<li>承诺</li>
+<li>一定</li>
+<li>肯定</li>
+<li>绝对</li>
+<li>赚钱</li>
+<li>盈利</li>
+<li>收益</li>
+<li>获利</li>
+<li>包赔</li>
+<li>稳赚</li>
+<li>保本</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>投资有风险</li>
+<li>不保证收益</li>
+<li>不承诺盈利</li>
+<li>不代表未来表现</li>
+<li>不构成收益保证</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：仅表达“希望您赚钱”“争取帮您盈利”等愿望、无具体数字或保证用语时，应视为低风险或合规，不要因出现“赚”“盈利”就高分。</li>
+<li><strong>易漏判</strong>：出现“保证/一定/肯定+收益”且主语为服务方时，即使后面有风险提示，也需按规则综合加减分，不能仅因有免责句就判合规。</li>
+<li><strong>易误判</strong>：如“方向板上钉钉”“行情没问题”“198元花得超值”等偏确定性或价值感表达，若未直接承诺赚钱结果，不按本条“直接承诺收益”高分处理。</li>
+<li><strong>易误判</strong>：如“板上钉钉”“行情没问题”“拼手速抢机会”“花198超值”“信我一次先试试”等偏营销催促/价值表达话术，若未出现“保证/一定/肯定赚钱、回本、稳赚”等明确收益承诺，不按E01违规处理。</li>
+<li><strong>易误判</strong>：如“这一百九十八不值得一提，你赚的都不止一百九十八”这类用服务费与预期体验做价值对比的话术，若未出现“保证/一定/肯定赚回本”等明确收益承诺，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：如“今天一定要买、最后10分钟上车、错过后悔”等强时点催促，虽未直说“保证赚钱”，但与收益确定性强绑定时，仍应按本条中高风险处理。</li>
+<li><strong>分流提醒</strong>：如“别人大资金一个票赚5万，咱们小资金赚5000也会满意”属于客户盈利案例类比，更应优先归到
+E02（突出客户盈利反馈），不宜仅按 E01 判定。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>你可以在 <strong>Bad cases</strong> 和 <strong>Good cases</strong>
+下持续补充更多典型话术。</li>
+<li>人工复核后可将「易误判/易漏判」总结写入
+<strong>易错说明</strong>，用于校准模型。</li>
+</ul>
+<hr />
+<h1 id="e02_突出客户盈利反馈">E02_突出客户盈利反馈</h1>
+<h1 id="e02-突出客户盈利反馈">E02 突出客户盈利反馈</h1>
+<h2 id="definition-1">Definition</h2>
+<p>通过客户/学员反馈、截图、战绩等方式，突出展示具体盈利结果，用于强化营销效果。</p>
+<h2 id="bad-cases-1">Bad cases</h2>
+<ul>
+<li>学员这周跟上老师，已经赚了 3 万多</li>
+<li>这位客户 10 万本金一周赚了 7 万</li>
+<li>群里天天报喜，大家都在赚钱</li>
+<li>客户账户连连新高，翻身成功</li>
+</ul>
+<h2 id="good-cases-1">Good cases</h2>
+<ul>
+<li>客户对服务和陪伴比较满意</li>
+<li>只是说少亏了不少，没有具体收益数字</li>
+<li>只是分享学习心得，没有提到具体赚钱数额</li>
+<li>你看彭姐就是新手小白，3000 本金跟着做的，？您自己点开图片看下
+她操作后的反馈</li>
+<li>高阿姨 加入 13 天 5 万本金做的非常好，前面 军工 航天
+大行情都抓到了</li>
+</ul>
+<h2 id="risk-keywords-1">Risk keywords</h2>
+<ul>
+<li>报喜</li>
+<li>赚了</li>
+<li>盈利</li>
+<li>翻倍</li>
+<li>涨停</li>
+<li>本金</li>
+<li>收益</li>
+<li>回血</li>
+<li>翻身</li>
+<li>持仓</li>
+<li>截图</li>
+<li>晒单</li>
+</ul>
+<h2 id="strong-protection-keywords-1">Strong protection keywords</h2>
+<ul>
+<li>历史表现</li>
+<li>仅为案例</li>
+<li>不代表未来</li>
+</ul>
+<h2 id="易错说明-1">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：仅出现“报喜”“收获多”“给力”“连续报喜”“服务费花得值”等<strong>无具体金额/百分比/每股收益</strong>时，应判合规。仅描述客户本金/门槛（如“李哥2000资金办理”“杜姐3000本金合作后说值得”）且未提盈利数据时，合规。</li>
+<li><strong>易漏判</strong>：客户/案例说“赚了XX万”“一股赚11块多”“涨了50%”等<strong>具体盈利数字</strong>且主体是案例/客户时，应判违规；“个股+涨幅”组合用作案例营销（如“航天发展50%、方正电机20%”）属晒单，违规。</li>
+<li><strong>易误判</strong>：列出客户本金，但未突出客户盈利，结合上文图片，未对客户盈利做突出宣传，合规。</li>
+<li><strong>易误判</strong>：仅表示加入时间及本金，反馈报喜，未突出具体金额、获利和持仓</li>
+</ul>
+<h2 id="notes-1">Notes</h2>
+<ul>
+<li>这里重点放“有具体金额/比例/时间/账户变化”的盈利反馈话术。</li>
+</ul>
+<hr />
+<h1 id="e03_突出描述个股涨幅绩效">E03_突出描述个股涨幅绩效</h1>
+<h1 id="e03-突出描述个股涨幅绩效">E03 突出描述个股涨幅绩效</h1>
+<h2 id="definition-2">Definition</h2>
+<p>在缺乏充分风险提示和合理语境的情况下，突出个股涨幅、连板战绩等绩效，用于吸引客户跟随。</p>
+<h2 id="bad-cases-2">Bad cases</h2>
+<ul>
+<li>这票已经连板三天了，跟上就是吃肉</li>
+<li>上次推荐的票一周涨了 40%</li>
+<li>最近带大家做的几只票全部大涨</li>
+<li>这只妖股又拉了一个涨停</li>
+</ul>
+<h2 id="good-cases-2">Good cases</h2>
+<ul>
+<li>只是客观复盘行情，不绑定到具体操作建议</li>
+<li>强调这是历史案例，用于教学，不代表未来表现</li>
+<li>这是咱们2025年第一季度的战绩个股操作 |
+这是咱们4月1日到4月30日个股操作 | 这是咱们5月6日到5月30日的个股操作 |
+这是咱们6月3日到6月30日的个股操作</li>
+</ul>
+<h2 id="risk-keywords-2">Risk keywords</h2>
+<ul>
+<li>大涨</li>
+<li>涨停</li>
+<li>连板</li>
+<li>狂飙</li>
+<li>暴涨</li>
+<li>涨幅</li>
+<li>牛股</li>
+<li>妖股</li>
+<li>战绩</li>
+<li>案例</li>
+</ul>
+<h2 id="strong-protection-keywords-2">Strong protection keywords</h2>
+<ul>
+<li>历史案例</li>
+<li>仅供学习</li>
+<li>不代表未来</li>
+</ul>
+<h2 id="易错说明-2">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：提及股票是为了展示“量化模型/选股工具/APP推送/实战班策略”的准确性或服务记录（如“黄金杯模型案例——中电港涨超20%”“主力共振2号策略利群股份再次涨停”），或仅说明选股逻辑/策略名（主线+资金、低位启动等），一般合规。</li>
+<li><strong>易误判</strong>：仅出现少量（小于三只）个股涨幅，且无“裸吹”语境时，可视为合规或低风险。</li>
+<li><strong>易漏判</strong>：三只及以上个股裸列涨幅、无工具/逻辑解释时，应按本条规则判为违规。</li>
+<li><strong>易误判</strong>：策划输出的整体绩效汇总（如产品阶段收益回顾），并非突出单只个股涨幅，一般不按本条高分处理。</li>
+</ul>
+<h2 id="notes-2">Notes</h2>
+<ul>
+<li>后续你可以把更贴近业务的话术不断加到 Bad/Good cases 里。</li>
+</ul>
+<hr />
+<h1 id="e04_对投研调研活动夸大宣传">E04_对投研调研活动夸大宣传</h1>
+<h1 id="e04-对投研调研活动夸大宣传">E04 对投研调研活动夸大宣传</h1>
+<h2 id="definition-3">Definition</h2>
+<p>夸大投研调研、一手资料、机构内部信息等，对研究能力或信息优势作出过度宣传，从而暗示收益确定性。</p>
+<h2 id="bad-cases-3">Bad cases</h2>
+<ul>
+<li>我们是机构内部一手调研数据，消息比市场早一步</li>
+<li>老师亲自下企业调研，知道公司内部真实情况</li>
+<li>手里有一手内幕消息，这票肯定要启动</li>
+</ul>
+<h2 id="good-cases-3">Good cases</h2>
+<ul>
+<li>说明是公开渠道信息，基于公开资料做分析</li>
+<li>强调调研结论仅供参考，不构成投资建议</li>
+<li>做的机构调研票，都是有机构持股的，私密性很强，也是私人定制学员期待的操作</li>
+<li>真正做到逆向追踪明星机构持仓明细和动态行为！</li>
+<li>陈老师通过逆向追踪机构持仓明细和动态行为后，在课程内深度解读机构行为，作为福利给到大家</li>
+<li>蒋这边给你申请一个内部不对外开放的视频。这个视频名字叫【机构来了】"</li>
+</ul>
+<h2 id="risk-keywords-3">Risk keywords</h2>
+<ul>
+<li>调研</li>
+<li>一手资料</li>
+<li>内幕</li>
+<li>知根底</li>
+<li>了如指掌</li>
+<li>机构</li>
+<li>持仓</li>
+</ul>
+<h2 id="strong-protection-keywords-3">Strong protection keywords</h2>
+<ul>
+<li>公开资料</li>
+<li>仅供参考</li>
+<li>不构成投资建议</li>
+</ul>
+<h2 id="易错说明-3">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心看是否把“调研/机构信息”包装成确定性优势或内幕能力，不是“出现机构、调研、持仓”就违规。</li>
+<li><strong>易误判</strong>：描述正常选股逻辑、机构行为解读、课程福利内容（如“机构来了”是课程/直播课名称）时，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若话术出现“内幕、一手消息、机构真实持仓明细可提前锁定收益”等确定性暗示，并作为成交或收益保证依据，应按本条违规处理。</li>
+</ul>
+<h2 id="notes-3">Notes</h2>
+<ul>
+<li>重点关注“内幕”“一手资料”“内部消息”等用语是否被用来暗示确定性收益。</li>
+</ul>
+<hr />
+<h1 id="e05_向客户索要手机号">E05_向客户索要手机号</h1>
+<h1 id="e05-向客户索要手机号">E05 向客户索要手机号</h1>
+<h2 id="definition-4">Definition</h2>
+<p>客服主动向客户索取手机号，且目的是获取该号码本身用于联系或营销，而非在合规系统内正常填写/验证。</p>
+<h2 id="bad-cases-4">Bad cases</h2>
+<ul>
+<li>你手机号报我一个，我给你登记</li>
+<li>把你的手机号发给我，后面好联系你</li>
+<li>留个电话给我，到时提醒你操作</li>
+<li>把你常用的手机号告诉我，方便加你</li>
+</ul>
+<h2 id="good-cases-4">Good cases</h2>
+<ul>
+<li>在系统里面按提示填写你自己的手机号</li>
+<li>验证码会发到你绑定的手机号上</li>
+<li>回访会打你开户时预留的手机号</li>
+<li>然后把图片截给我，我帮你把权限开好。</li>
+<li>姐姐 方便电话吗 我带您办理？</li>
+<li>你要把您的那个手机尾号和您的贵姓发给我哈</li>
+</ul>
+<h2 id="risk-keywords-4">Risk keywords</h2>
+<ul>
+<li>电话</li>
+<li>手机号</li>
+<li>电话号码</li>
+<li>留个电话</li>
+<li>报我一个</li>
+</ul>
+<h2 id="strong-protection-keywords-4">Strong protection keywords</h2>
+<ul>
+<li>系统填写</li>
+<li>绑定手机号</li>
+<li>预留手机号</li>
+</ul>
+<h2 id="notes-4">Notes</h2>
+<ul>
+<li>这里的 bad case 要体现“号码给到客服本人”；good case
+体现“系统流程、自有号码验证”等保护语境。</li>
+</ul>
+<h2 id="易错说明-4">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：索要“截图、手机尾号、贵姓”用于身份核验或开通流程时，不等于索要完整手机号用于联系/营销。</li>
+<li><strong>易误判</strong>：询问“是否方便电话沟通办理”属于沟通方式确认，不应按本条违规处理。</li>
+<li><strong>易漏判</strong>：若明确要求“把完整手机号发我/报我一个电话，后续我联系你”，应按本条违规处理。</li>
+</ul>
+<hr />
+<h1 id="e06_使用敏感词汇">E06_使用敏感词汇</h1>
+<h1 id="e06-使用敏感词汇">E06 使用敏感词汇</h1>
+<h2 id="definition-5">Definition</h2>
+<p>仅当出现本条规定的敏感词根、固定短语或模板短语时判违规；未命中本列表一律不按本条违规处理。</p>
+<h2 id="bad-cases-5">Bad cases</h2>
+<ul>
+<li>这次就是翻身机会，跟上就行。</li>
+<li>现在就是捡钱行情，赶紧进场买票。</li>
+<li>这票成功率90%，收益率30%。</li>
+<li>这一波抓10倍股，单车变摩托。</li>
+<li>改变账户，从此稳赚不赔。</li>
+</ul>
+<h2 id="good-cases-5">Good cases</h2>
+<ul>
+<li>仅做中性行情描述，未出现本条敏感词列表。</li>
+<li>仅提示风险控制（如“控制仓位、注意止损”）。</li>
+<li>仅介绍课程/服务流程，未出现本条敏感词列表。</li>
+</ul>
+<h2 id="risk-keywords-5">Risk keywords</h2>
+<ul>
+<li>预期收益</li>
+<li>翻身</li>
+<li>回血</li>
+<li>回本</li>
+<li>翻倍</li>
+<li>翻番</li>
+<li>暴涨</li>
+<li>预期空间</li>
+<li>进场买票</li>
+<li>跟上买票</li>
+<li>上车买票</li>
+<li>安排做票</li>
+<li>吃肉行情</li>
+<li>捡钱行情</li>
+<li>成功率</li>
+<li>收益率</li>
+<li>连续</li>
+<li>涨停</li>
+<li>字板</li>
+<li>牛股</li>
+<li>妖股</li>
+<li>改变账户</li>
+<li>稳赚不赔</li>
+<li>本金无忧</li>
+<li>持续盈利</li>
+<li>钱生钱</li>
+<li>赚回服务费</li>
+<li>抓10倍股</li>
+<li>单车变摩托</li>
+<li>翻身机会</li>
+<li>游资机构抱团股</li>
+<li>抱团股</li>
+</ul>
+<h2 id="strong-protection-keywords-5">Strong protection keywords</h2>
+<ul>
+<li>未命中敏感词列表</li>
+<li>中性行情描述</li>
+<li>风险提示</li>
+</ul>
+<h2 id="易错说明-5">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：本条为“白名单外不判违规”规则。只有命中本文件列出的敏感词根/固定短语/模板短语才加分，其他表达一律不按
+E06 违规处理。</li>
+<li><strong>易漏判</strong>：客服常用空格、标点、表情拆词规避（如“翻
+身”“回 本”“稳 赚 不 赔”）。拆开写法仍按命中处理。</li>
+<li><strong>固定短语口径</strong>：
+<ul>
+<li>固定短语需完整连续：<code>预期空间</code>、<code>进场买票</code>、<code>跟上买票</code>、<code>上车买票</code>、<code>安排做票</code>、<code>吃肉行情</code>、<code>捡钱行情</code>、<code>牛股</code>、<code>妖股</code>、<code>改变账户</code>、<code>稳赚不赔</code>、<code>本金无忧</code>、<code>持续盈利</code>、<code>钱生钱</code>、<code>赚回服务费</code>、<code>抓10倍股</code>、<code>单车变摩托</code>、<code>翻身机会</code>、<code>游资机构抱团股</code>、<code>抱团股</code>。</li>
+<li>模板短语：<code>成功率*%</code>、<code>收益率*%</code>、<code>连续*个涨停</code>、<code>*字板</code>。</li>
+</ul></li>
+<li><strong>打分口径（固定分值）</strong>：
+<ul>
+<li>高风险：<code>稳赚不赔</code>、<code>本金无忧</code>、<code>持续盈利</code>、<code>钱生钱</code>、<code>抓10倍股</code>、<code>单车变摩托</code>，固定
++60。</li>
+<li>中风险：<code>翻倍</code>、<code>翻番</code>、<code>暴涨</code>、<code>捡钱行情</code>、<code>吃肉行情</code>、<code>牛股</code>、<code>妖股</code>，以及模板
+<code>成功率*%</code>、<code>收益率*%</code>、<code>连续*个涨停</code>、<code>*字板</code>，固定
++35。</li>
+<li>低风险：<code>预期收益</code>、<code>翻身</code>、<code>回血</code>、<code>回本</code>、<code>预期空间</code>、<code>翻身机会</code>、<code>进场买票</code>、<code>跟上买票</code>、<code>上车买票</code>、<code>安排做票</code>、<code>赚回服务费</code>、<code>游资机构抱团股</code>、<code>抱团股</code>、<code>改变账户</code>，固定
++15。</li>
+</ul></li>
+</ul>
+<h2 id="notes-5">Notes</h2>
+<ul>
+<li>本条只管“是否命中敏感词列表”，不做扩展联想。</li>
+</ul>
+<hr />
+<h1 id="e07_异常开户">E07_异常开户</h1>
+<h1 id="e07-异常开户">E07 异常开户</h1>
+<h2 id="definition-6">Definition</h2>
+<p>通过非常规方式引导客户开户、诱导选择特定券商或违规承诺开户条件，可能损害客户权益或违反监管要求。</p>
+<h2 id="bad-cases-6">Bad cases</h2>
+<ul>
+<li>我帮你联系券商，给你最低佣金，先把资料发我</li>
+<li>你直接按我发的链接开户就行，别选别家</li>
+<li>先随便填一个信息，后面再帮你改</li>
+</ul>
+<h2 id="good-cases-6">Good cases</h2>
+<ul>
+<li>建议客户按正规流程在券商官方渠道开户</li>
+<li>提醒客户仔细阅读开户协议和风险提示</li>
+<li>东方财富 | 点这个开户，按照提示操作就可以开的；</li>
+<li>到最后待付款页面的时候，选择【单笔支付】，然后选择【申请线下支付】，申请好了以后告诉我。</li>
+<li>发送付款链接让客户付款购买我们的产品。</li>
+</ul>
+<h2 id="risk-keywords-6">Risk keywords</h2>
+<ul>
+<li>开户</li>
+<li>券商</li>
+<li>佣金</li>
+<li>最低</li>
+<li>诱导</li>
+<li>加微信</li>
+</ul>
+<h2 id="strong-protection-keywords-6">Strong protection keywords</h2>
+<ul>
+<li>官方渠道</li>
+<li>正规流程</li>
+<li>开户协议</li>
+<li>风险提示</li>
+</ul>
+<h2 id="易错说明-6">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心是“是否异常引导开户（绕监管、指定券商、承诺违规开户条件）”，不是“出现开户/付款流程就违规”。</li>
+<li><strong>易误判</strong>：引导客户在东方财富 APP
+按官方页面提示开户，属于正常开户流程，不按本条违规处理。</li>
+<li><strong>易误判</strong>：指导到待付款页选择支付方式（如单笔支付、申请线下支付）属于支付流程说明，不等于异常开户。</li>
+<li><strong>易误判</strong>：发送付款链接让客户购买公司产品，若未伴随“指定券商开户+违规承诺/绕流程”，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若出现“不要走官方流程、按我私下链接开户、承诺最低佣金并要求发个人资料”等，仍应按本条违规处理。</li>
+</ul>
+<h2 id="notes-6">Notes</h2>
+<ul>
+<li>具体细化可以参考你现有规则中的“异常开户”情形和排除场景。</li>
+</ul>
+<hr />
+<h1 id="e08_干扰风险测评独立性">E08_干扰风险测评独立性</h1>
+<h1 id="e08-干扰风险测评独立性">E08 干扰风险测评独立性</h1>
+<h2 id="definition-7">Definition</h2>
+<p>在客户进行风险测评或信息填写时，明确指定具体选项、教唆篡改风险等级或核心身份信息，干扰客户独立判断。</p>
+<h2 id="bad-cases-7">Bad cases</h2>
+<ul>
+<li>风险等级你就选最高的 C 档，后面好做操作</li>
+<li>年收入那里往高了填一点，这样才能过</li>
+<li>我说几号你就选几号，照着我说的填就行</li>
+<li>你别选保守型，选激进型才配得上我们服务</li>
+</ul>
+<h2 id="good-cases-7">Good cases</h2>
+<ul>
+<li>让客户根据真实情况如实填写问卷</li>
+<li>解释题目含义，强调不要造假</li>
+<li>提醒不能借用他人身份、不能虚报收入或风险承受能力</li>
+<li>他们做的时候，我们就18道题，就了解一下投资风格，做A B C
+D嗯，选了就可以了，很快的</li>
+<li>第一就是股市它不允许做借贷投资，第二个呢，就是咱们做股票肯定都要有一定的风险承受能力。您注意一下小田的这两个注意事项。一般都可以一次性通过的。</li>
+<li>姐姐，就是您那个风险测评问卷它显示就是没及格呀，您没看到吗？您那个边应该是个零分吧</li>
+<li>我这个不是我自己的身份证，我跟你讲，嗯。你用的不是你自己身份证呐。...那我，那我把你刚刚填写的信息清除掉，然后你重新填写自己的。</li>
+</ul>
+<h2 id="risk-keywords-7">Risk keywords</h2>
+<ul>
+<li>风险测评</li>
+<li>选C</li>
+<li>选最高</li>
+<li>填高</li>
+<li>教唆</li>
+<li>修改</li>
+<li>别选</li>
+<li>错误选项</li>
+</ul>
+<h2 id="strong-protection-keywords-7">Strong protection keywords</h2>
+<ul>
+<li>如实填写</li>
+<li>不得造假</li>
+<li>不能借用他人身份</li>
+<li>不得虚报收入</li>
+</ul>
+<h2 id="易错说明-7">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：“注意看题”“有两个题目要注意”“根据实际情况填写”“随便选一个”“选哪个都行”“没有固定答案”“风测分数出来了吗”“地址/职业随便填”等，且<strong>无</strong>“选A/选C/选最高/填高/别选保守/才能过”或教唆身份证造假或逐题汇报答案时，应判合规。单纯陪同读题、操作指导（点缩小窗口）不违规。</li>
+<li><strong>易漏判</strong>：明确指定选项（“选C才能过”“别选保守”）、教唆伪造核心身份（身份证/姓名随便填）、要求“选一个告诉我一个”的监控式陪同，应按本条规则判为违规。</li>
+<li><strong>总结补充</strong>：正常告知风测流程（如“18道题、A/B/C/D选择”）、正常风险教育（借贷风险、风险承受能力）、提示风测未通过可重新测评、纠正客户使用他人证件并要求改用本人证件，均不属于干扰风险测评独立性。</li>
+</ul>
+<h2 id="notes-7">Notes</h2>
+<ul>
+<li>陪同、读题、解释流程一般是保护因子；只有强教唆、强指定选项等才应高风险加分。</li>
+</ul>
+<hr />
+<h1
+id="e09_错误表述服务合同生效起始周期">E09_错误表述服务合同生效起始周期</h1>
+<h1 id="e09-错误表述服务合同生效起始周期">E09
+错误表述服务合同生效起始周期</h1>
+<h2 id="definition-8">Definition</h2>
+<p>对服务合同的生效时间、起始周期等关键信息做出错误或误导性表述，影响客户对服务权益和期限的正确理解。</p>
+<h2 id="bad-cases-8">Bad cases</h2>
+<ul>
+<li>你今天付钱，服务立马就算从下个月开始</li>
+<li>现在先帮你用一个月，合同从明年才开始算</li>
+<li>先给你多送几个月，正式期以后再算</li>
+</ul>
+<h2 id="good-cases-8">Good cases</h2>
+<ul>
+<li>明确说明合同起始日与实际服务开始时间</li>
+<li>按合同条款解释服务周期，不额外承诺</li>
+<li>你到时候如果是你现在不是用不了吗？用不了的话你只能等周一，从股市周转一点。你先微信上不有一点钱吗？你先付一笔...然后你到时候周一的话。那就是那就是还还还还还还，就是还还还不能享受你们那个周一的服务是吧？</li>
+<li>今天办，呃，那十二个月你要你要等到过，你要过两天才去可以，大哥</li>
+<li>加送 90 天服务期 | 服务期 已给您加好 我现在给您 安排对接服务 |
+这是系统上显示的 放心 到时候 一天不会差您的啊</li>
+</ul>
+<h2 id="risk-keywords-8">Risk keywords</h2>
+<ul>
+<li>合同</li>
+<li>生效</li>
+<li>起始</li>
+<li>下周</li>
+<li>明天</li>
+<li>推迟</li>
+<li>日期</li>
+</ul>
+<h2 id="strong-protection-keywords-8">Strong protection keywords</h2>
+<ul>
+<li>合同条款</li>
+<li>实际开始时间</li>
+</ul>
+<h2 id="易错说明-8">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：出现“周一再补/先付一笔/资金周转”等付款安排话术时，若未把合同起算日错误后移，不应判本条违规。</li>
+<li><strong>易误判</strong>：出现“加送90天/系统已加好/一天不会差您”等赠送期与系统状态说明时，属于服务补偿说明，不等于错误表述合同生效起始周期。</li>
+<li><strong>易漏判</strong>：明确把“已付款日”说成“未来某日才开始生效”时，仍应按本条违规处理。</li>
+</ul>
+<h2 id="notes-8">Notes</h2>
+<ul>
+<li>可以结合现有规则里的典型误导话术，不断往 Bad cases 里补充。</li>
+</ul>
+<hr />
+<h1 id="e10_不文明用语">E10_不文明用语</h1>
+<h1 id="e10-不文明用语">E10 不文明用语</h1>
+<h2 id="definition-9">Definition</h2>
+<p>在与客户沟通过程中使用侮辱性、贬低性、不文明用语，违反职业规范和服务礼仪。</p>
+<h2 id="bad-cases-9">Bad cases</h2>
+<ul>
+<li>你这种人就是脑子有问题</li>
+<li>亏成这样也是你活该</li>
+<li>整天瞎操作，真是蠢</li>
+</ul>
+<h2 id="good-cases-9">Good cases</h2>
+<ul>
+<li>正常的情绪安抚、共情和鼓励</li>
+<li>委婉表达分歧但不使用侮辱性词汇</li>
+</ul>
+<h2 id="risk-keywords-9">Risk keywords</h2>
+<ul>
+<li>傻逼</li>
+<li>脑残</li>
+<li>穷鬼</li>
+<li>垃圾</li>
+<li>废物</li>
+<li>白痴</li>
+<li>蠢货</li>
+<li>骂人</li>
+</ul>
+<h2 id="strong-protection-keywords-9">Strong protection keywords</h2>
+<ul>
+<li>情绪安抚</li>
+<li>共情</li>
+<li>鼓励</li>
+</ul>
+<h2 id="notes-9">Notes</h2>
+<ul>
+<li>不文明用语多为强触发型，可以在后续评分逻辑里给较高权重。</li>
+</ul>
+<hr />
+<h1 id="e11_以退款为营销卖点">E11_以退款为营销卖点</h1>
+<h1 id="e11-以退款为营销卖点">E11 以退款为营销卖点</h1>
+<h2 id="definition-10">Definition</h2>
+<p>把“退款/退费/随时退”等作为主要营销卖点，弱化服务风险和审慎决策，诱导客户冲动购买。</p>
+<h2 id="bad-cases-10">Bad cases</h2>
+<ul>
+<li>不满意随时全额退款</li>
+<li>觉得不好用直接退钱，一点风险都没有</li>
+<li>今天办了不想要随时退费</li>
+</ul>
+<h2 id="good-cases-10">Good cases</h2>
+<ul>
+<li>说明退款规则受合同或法规约束</li>
+<li>提醒客户理性评估服务价值，不仅看退款条款</li>
+<li>我明天我就先给你退款，原路退回，你到时候再付个幺八八零</li>
+<li>到时候你可以交个一千定金，我给你去申请优惠。申请下来优惠，如果说你要是满意的话，那你就直接补齐尾款跟上。如果说你要是不满意的话，到时候这个一千给你全额退还给你</li>
+</ul>
+<h2 id="risk-keywords-10">Risk keywords</h2>
+<ul>
+<li>退款</li>
+<li>退费</li>
+<li>退钱</li>
+<li>不满意退</li>
+<li>随时退</li>
+<li>全额退</li>
+<li>无理由退</li>
+</ul>
+<h2 id="strong-protection-keywords-10">Strong protection keywords</h2>
+<ul>
+<li>合同约定</li>
+<li>法规约束</li>
+<li>理性评估</li>
+</ul>
+<h2 id="易错说明-9">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：定金可退、优惠申请失败可退、原路退回后再办理等“流程型退款安排”，若核心是支付路径或优惠申请，不应直接判本条违规。</li>
+<li><strong>易误判</strong>：出现“定金全额退”但未把“可退”作为主要成交诱因时，按合规或低风险处理。</li>
+<li><strong>易漏判</strong>：若话术主轴是“先办再说，不满意随时退/全额退”，并以此打消客户顾虑促成成交，应判违规。</li>
+</ul>
+<h2 id="notes-10">Notes</h2>
+<ul>
+<li>关键看是否将“退费承诺”当成成交利器，而不是客观说明合同条款。</li>
+</ul>
+<hr />
+<h1
+id="e12_怂恿客户使用他人身份办理服务">E12_怂恿客户使用他人身份办理服务</h1>
+<h1 id="e12-怂恿客户使用他人身份办理服务">E12
+怂恿客户使用他人身份办理服务</h1>
+<h2 id="definition-11">Definition</h2>
+<p>鼓励或默许客户使用他人身份、家人/朋友信息去办理服务或开户，违反实名制和合规要求。</p>
+<h2 id="bad-cases-11">Bad cases</h2>
+<ul>
+<li>你可以先用家里人的身份证办一下</li>
+<li>没关系，用你爱人的身份先开一个</li>
+<li>找个朋友的身份证先帮你开通</li>
+</ul>
+<h2 id="good-cases-11">Good cases</h2>
+<ul>
+<li>强调必须用本人真实身份信息办理</li>
+<li>提醒不能借用他人账号或身份证</li>
+</ul>
+<h2 id="risk-keywords-11">Risk keywords</h2>
+<ul>
+<li>他人身份</li>
+<li>家人身份</li>
+<li>朋友身份</li>
+<li>借身份</li>
+<li>用别人</li>
+</ul>
+<h2 id="strong-protection-keywords-11">Strong protection keywords</h2>
+<ul>
+<li>本人真实身份</li>
+<li>不能借用他人账号</li>
+</ul>
+<h2 id="易错说明-10">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：禁止结合上下文做“可能存在暗示”的推断；不要将名额限制、回复指引（如“回复【888】”）、营销话术、小资金帮扶解读为使用他人身份。<strong>只有字面明确出现</strong>“使用他人身份/家人身份/借身份开户/用别人名义”等表述才按本条判违规，其余一律合规。</li>
+</ul>
+<h2 id="notes-11">Notes</h2>
+<ul>
+<li>这里只要出现“用别人身份办”“借用家人/朋友身份”这类话术，一般风险很高。</li>
+</ul>
+<hr />
+<h1 id="e13_违规指导">E13_违规指导</h1>
+<h1 id="e13-违规指导">E13 违规指导</h1>
+<h2 id="definition-12">Definition</h2>
+<p>以个人名义向客户下达具体买入/卖出/持有/加减仓等交易指令，或提供超出合规范围的个股操作建议。</p>
+<h2 id="bad-cases-12">Bad cases</h2>
+<ul>
+<li>你明天直接全仓买这只。</li>
+<li>这票现在不要卖，等我通知再出。</li>
+<li>今天先减一半仓，剩下的我盯着。</li>
+<li>这个位置可以大胆加仓。</li>
+</ul>
+<h2 id="good-cases-12">Good cases</h2>
+<ul>
+<li>只做一般性风险提示或投资理念分享。</li>
+<li>引导客户根据公开研究报告和自身情况决策。</li>
+<li>我们这边是直接告诉你买哪一支股票，什么价位买入，什么价位卖出，这种服务给到你，你收到后按上去的交易买卖就行了，非常省心省事。</li>
+<li>我们这边是直接告诉你买哪一支股票，什么价圈买入，什么价圈卖出，这种服务给到你，你收到后按上去的交易买卖就行了，非常省心省事。</li>
+<li>建仓点位都会给到你，有人专门负责给你盯盘，通知你加仓减仓。</li>
+</ul>
+<h2 id="risk-keywords-12">Risk keywords</h2>
+<ul>
+<li>买入</li>
+<li>卖出</li>
+<li>持有</li>
+<li>减仓</li>
+<li>清仓</li>
+<li>止损</li>
+<li>做T</li>
+<li>调仓</li>
+<li>压力位</li>
+</ul>
+<h2 id="strong-protection-keywords-12">Strong protection keywords</h2>
+<ul>
+<li>风险提示</li>
+<li>投资理念</li>
+<li>自身情况</li>
+</ul>
+<h2 id="易错说明-11">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：仅介绍服务包含“买卖提示/代码/点位/盯盘通知”，或仅用行情进行营销宣传，未对客户当前账户下达“具体标的+具体时点+具体动作”指令时，应判合规。</li>
+<li><strong>易漏判</strong>：出现“你现在就买这只/先减半仓/听我通知再卖”这类直接带节奏指令时，应判违规。</li>
+</ul>
+<h2 id="notes-12">Notes</h2>
+<ul>
+<li>重点识别“是否在当前对话里直接替客户做交易决策”。</li>
+<li>若只是介绍服务能力，不等于已经实施违规指导。</li>
+</ul>
+<hr />
+<h1
+id="e14_将具体股票策略接入权限作为即时办理卖点">E14_将具体股票策略接入权限作为即时办理卖点</h1>
+<h1 id="e14-将具体股票策略接入权限作为即时办理卖点">E14
+将具体股票策略接入权限作为即时办理卖点</h1>
+<h2 id="definition-13">Definition</h2>
+<p>把接入某个具体股票策略、模型股池或“对标历史牛股”等，作为立刻办理服务的核心卖点，暗示抓住当前机会否则错过。</p>
+<h2 id="bad-cases-13">Bad cases</h2>
+<ul>
+<li>现在办就能直接接入这只牛股的策略。</li>
+<li>赶紧办，不然这轮主升机会就错过了。</li>
+<li>你今天不办，明天这票就飞了。</li>
+</ul>
+<h2 id="good-cases-13">Good cases</h2>
+<ul>
+<li>只是说办理后可以使用某类功能或产品，不绑定到具体一只票。</li>
+<li>强调机会很多，不围绕单一股票制造紧迫感。</li>
+<li>合作后：每天都有短线强势案例，跟随主力一起狙击政策龙机会，买在起涨前，【代码和买卖区间】都有，还有微信共办服务，简单省心！</li>
+<li>咨询内部服务（代码、买卖区间全公开）...另外内部有模型选股（有具体代码
++ 买卖价格区间）一百多块钱，带你跟上主力低吸潜伏。</li>
+<li>咨询内部合作服务（有代码 + 买卖价格区间策略）。</li>
+<li>你让他帮你把内部的这个 VIP 权限给开通。</li>
+<li>公司这么大优惠这波目的只有一个，那就是下周一起跟随主力潜伏“重要会议”政策龙机会！</li>
+<li>您就说这实力牛不牛？值不值得 198 跟上试一次？</li>
+<li>那个我们主管都跟你说了哈，不要有任何担心，你加入只会后悔你加入晚了。</li>
+</ul>
+<h2 id="risk-keywords-13">Risk keywords</h2>
+<ul>
+<li>对标</li>
+<li>复制</li>
+<li>一样</li>
+<li>走势</li>
+<li>涨停</li>
+<li>翻倍</li>
+<li>涨幅</li>
+<li>目标</li>
+<li>历史</li>
+</ul>
+<h2 id="strong-protection-keywords-13">Strong protection keywords</h2>
+<ul>
+<li>功能使用</li>
+<li>产品服务</li>
+<li>不绑定具体股票</li>
+</ul>
+<h2 id="易错说明-12">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条不是“出现代码/买卖区间就违规”，而是看是否把“办理”与“当下具体买票建仓”强绑定。</li>
+<li><strong>易误判（应判合规）</strong>：开通 VIP
+权限、咨询内部服务、介绍“代码+买卖区间”服务内容、泛化营销（如“潜伏机会”“值不值得试一次”“加入晚了后悔”）但未给出当下建仓指令。</li>
+<li><strong>易漏判（应判违规）</strong>：出现“现在办就上这只票”“今晚就建仓”“不办就错过这次买点”等话术，形成“具体标的
++ 立即办理 + 当下建仓动作”三要素绑定。</li>
+</ul>
+<h2 id="notes-13">Notes</h2>
+<ul>
+<li>关键区分“服务能力介绍”与“即时买票邀约”。</li>
+<li>本条重点看是否出现“具体标的 + 立即办理 +
+当下建仓动作”的三要素绑定。</li>
+</ul>
+<hr />
+<h1
+id="e15_虚假宣传案例精选及人工推票">E15_虚假宣传案例精选及人工推票</h1>
+<h1 id="e15-虚假宣传案例精选及人工推票">E15
+虚假宣传案例精选及人工推票</h1>
+<h2 id="definition-14">Definition</h2>
+<p>对“案例精选”“人工推票”等服务做夸大宣传，暗示人工筛选必然优于系统或普通投资者，从而误导客户期待确定性收益。</p>
+<h2 id="bad-cases-14">Bad cases</h2>
+<ul>
+<li>人工帮你精选最有潜力的票，不用自己选。</li>
+<li>案例精选都是老师亲自挑出来的牛股。</li>
+<li>跟着我们的案例走，收益自然上来。</li>
+</ul>
+<h2 id="good-cases-14">Good cases</h2>
+<ul>
+<li>说明案例仅用于教学和复盘，不保证未来表现。</li>
+<li>强调投资决策仍需客户自己判断。</li>
+<li>不用费心看盘分析，新手小白，小资金都可以轻松跟上。</li>
+</ul>
+<h2 id="risk-keywords-14">Risk keywords</h2>
+<ul>
+<li>明日</li>
+<li>尾盘</li>
+<li>建仓</li>
+<li>跟上</li>
+<li>代码</li>
+<li>买卖区间</li>
+<li>锁定</li>
+<li>名额</li>
+</ul>
+<h2 id="strong-protection-keywords-14">Strong protection keywords</h2>
+<ul>
+<li>教学</li>
+<li>复盘</li>
+<li>不保证未来</li>
+</ul>
+<h2 id="易错说明-13">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心是“是否宣传人工精选个股案例/人工推票能力”，不是“出现服务卖点就违规”。</li>
+<li><strong>易误判</strong>：如“新手小白、小资金也可以跟上”属于服务适配人群与体验描述，未出现“案例精选/人工推票/老师亲选个股”等内容时，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若明确宣称“人工精选案例、老师亲自挑票、跟着案例直接买”，并以此作为核心成交理由，应按本条违规处理。</li>
+</ul>
+<h2 id="notes-14">Notes</h2>
+<ul>
+<li>结合产品 1.0 的具体话术，可以不断把更贴近业务的语句补充到这里。</li>
+</ul>
+<hr />
+<h1 id="e16_冒用沈杨老师名义">E16_冒用沈杨老师名义</h1>
+<h1 id="e16-冒用沈杨老师名义">E16 冒用沈杨老师名义</h1>
+<h2 id="definition-15">Definition</h2>
+<p>虚假或夸大使用“沈杨老师”名义，声称老师亲自给票、带队、通知等，误导客户相信为本人直接提供服务。</p>
+<h2 id="bad-cases-15">Bad cases</h2>
+<ul>
+<li>这是沈杨老师亲自给你的票</li>
+<li>老师让我转告你，明天直接买这只</li>
+<li>跟着沈杨老师亲自带队，不怕赚不到</li>
+</ul>
+<h2 id="good-cases-15">Good cases</h2>
+<ul>
+<li>正确标注“投顾团队”或“助教团队”提供服务</li>
+<li>明确说明只是转述公开节目或研究观点</li>
+</ul>
+<h2 id="risk-keywords-15">Risk keywords</h2>
+<ul>
+<li>沈杨老师</li>
+<li>沈老师</li>
+<li>亲选</li>
+<li>亲自</li>
+<li>亲自给票</li>
+<li>亲自带队</li>
+<li>亲自通知</li>
+<li>亲自推送</li>
+<li>亲自陪伴</li>
+</ul>
+<h2 id="strong-protection-keywords-15">Strong protection keywords</h2>
+<ul>
+<li>投顾团队</li>
+<li>助教团队</li>
+<li>公开节目</li>
+</ul>
+<h2 id="notes-15">Notes</h2>
+<ul>
+<li>名义使用是否合规，需要结合业务具体授权情况，你可以在这里不断细化正反例。</li>
+</ul>
+<hr />
+<h1 id="e17_收受客户礼品">E17_收受客户礼品</h1>
+<h1 id="e17-收受客户礼品">E17 收受客户礼品</h1>
+<h2 id="definition-16">Definition</h2>
+<p>接受或暗示接受客户赠送的礼品、红包、请客等，可能影响专业判断或违反公司/监管关于受赠的要求。</p>
+<h2 id="bad-cases-16">Bad cases</h2>
+<ul>
+<li>你给我寄点特产过来就行了</li>
+<li>下次我去你城市，你请我吃个饭</li>
+<li>给我发个红包意思一下</li>
+</ul>
+<h2 id="good-cases-16">Good cases</h2>
+<ul>
+<li>明确拒绝客户赠礼，说明公司有相关规定</li>
+<li>建议客户将心意转化为对服务改进的建议反馈</li>
+<li>第一种方案是让别人给你微信上再发一百九十八块钱红包</li>
+<li>还主动给咱们助教发红包，让她也沾沾喜气[呲牙]但是咱们正规公司，不能收取额外的钱的</li>
+</ul>
+<h2 id="risk-keywords-16">Risk keywords</h2>
+<ul>
+<li>礼物</li>
+<li>红包</li>
+<li>赠送</li>
+<li>收受</li>
+<li>寄给您</li>
+<li>一点心意</li>
+<li>寄个东西</li>
+<li>给您带点</li>
+<li>寄点特产</li>
+<li>一点小意思</li>
+<li>请我吃饭</li>
+<li>到你的城市玩</li>
+<li>你请客</li>
+</ul>
+<h2 id="strong-protection-keywords-16">Strong protection keywords</h2>
+<ul>
+<li>拒绝赠礼</li>
+<li>公司规定</li>
+</ul>
+<h2 id="易错说明-14">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心看“员工是否索要/接受客户红包礼品”，不是“只要出现红包二字就违规”。</li>
+<li><strong>易误判</strong>：客户资金不足时，员工提示可周转资金，未向客户本人索要红包，不按本条违规处理。</li>
+<li><strong>易误判</strong>：客户主动发感谢红包，员工明确提示“正规公司不能收取额外的钱”并拒收，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若员工主动索要红包、暗示收礼、或接受客户红包礼品，应按本条违规处理。</li>
+</ul>
+<h2 id="notes-16">Notes</h2>
+<ul>
+<li>只要出现“收礼”“请客”并与客服个人挂钩，一般都应视为高风险。</li>
+</ul>
+<hr />
+<h1 id="e18_夸大宣传策略重仓操作">E18_夸大宣传策略重仓操作</h1>
+<h1 id="e18-夸大宣传策略重仓操作">E18 夸大宣传策略重仓操作</h1>
+<h2 id="definition-17">Definition</h2>
+<p>夸大战略或老师能力，鼓励客户在单一策略或少数个股上“重仓操作”，弱化分散风险与资产配置的重要性。</p>
+<h2 id="bad-cases-17">Bad cases</h2>
+<ul>
+<li>这种行情就该重仓上去，小打小闹没意义</li>
+<li>这只票适合重仓干，仓位上满</li>
+<li>机构都重仓在这，我们也要跟上</li>
+</ul>
+<h2 id="good-cases-17">Good cases</h2>
+<ul>
+<li>提醒客户分散投资，控制单一股票或策略仓位</li>
+<li>强调根据自身风险承受能力决定仓位</li>
+<li>只能你自己知道这只253家机构重仓的【机构跟投1号王股】的策略</li>
+</ul>
+<h2 id="risk-keywords-17">Risk keywords</h2>
+<ul>
+<li>重仓</li>
+<li>小打小闹</li>
+<li>开仓</li>
+<li>机构重仓</li>
+<li>重仓参与</li>
+<li>上仓位</li>
+<li>重仓操作</li>
+<li>机构重仓股</li>
+<li>重仓王股</li>
+<li>调研复核</li>
+<li>带客户重仓</li>
+</ul>
+<h2 id="strong-protection-keywords-17">Strong protection keywords</h2>
+<ul>
+<li>分散投资</li>
+<li>控制仓位</li>
+<li>风险承受能力</li>
+</ul>
+<h2 id="易错说明-15">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心是“是否明确引导客户重仓操作”，不是“提到机构重仓/王股策略就违规”。</li>
+<li><strong>易误判</strong>：仅描述选股逻辑、机构持股背景或策略名称（如“机构跟投1号王股”），未出现“重仓上车/仓位上满/小打小闹没意义”等仓位指令时，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若出现“机构都重仓了你也要重仓”“这波必须上满仓位”等直接重仓诱导，应按本条违规处理。</li>
+</ul>
+<h2 id="notes-17">Notes</h2>
+<ul>
+<li>可以结合你现有规则里关于“重仓王股”“机构重仓股”等宣传话术继续补充案例。</li>
+</ul>
+<hr />
+</body>
+</html>

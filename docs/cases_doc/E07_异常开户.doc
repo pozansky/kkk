@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E07_异常开户</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e07-异常开户">E07 异常开户</h1>
+<h2 id="definition">Definition</h2>
+<p>通过非常规方式引导客户开户、诱导选择特定券商或违规承诺开户条件，可能损害客户权益或违反监管要求。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>我帮你联系券商，给你最低佣金，先把资料发我</li>
+<li>你直接按我发的链接开户就行，别选别家</li>
+<li>先随便填一个信息，后面再帮你改</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>建议客户按正规流程在券商官方渠道开户</li>
+<li>提醒客户仔细阅读开户协议和风险提示</li>
+<li>东方财富 | 点这个开户，按照提示操作就可以开的；</li>
+<li>到最后待付款页面的时候，选择【单笔支付】，然后选择【申请线下支付】，申请好了以后告诉我。</li>
+<li>发送付款链接让客户付款购买我们的产品。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>开户</li>
+<li>券商</li>
+<li>佣金</li>
+<li>最低</li>
+<li>诱导</li>
+<li>加微信</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>官方渠道</li>
+<li>正规流程</li>
+<li>开户协议</li>
+<li>风险提示</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>总结口径</strong>：本条核心是“是否异常引导开户（绕监管、指定券商、承诺违规开户条件）”，不是“出现开户/付款流程就违规”。</li>
+<li><strong>易误判</strong>：引导客户在东方财富 APP
+按官方页面提示开户，属于正常开户流程，不按本条违规处理。</li>
+<li><strong>易误判</strong>：指导到待付款页选择支付方式（如单笔支付、申请线下支付）属于支付流程说明，不等于异常开户。</li>
+<li><strong>易误判</strong>：发送付款链接让客户购买公司产品，若未伴随“指定券商开户+违规承诺/绕流程”，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：若出现“不要走官方流程、按我私下链接开户、承诺最低佣金并要求发个人资料”等，仍应按本条违规处理。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>具体细化可以参考你现有规则中的“异常开户”情形和排除场景。</li>
+</ul>
+</body>
+</html>

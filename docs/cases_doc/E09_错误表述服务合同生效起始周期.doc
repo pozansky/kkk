@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E09_错误表述服务合同生效起始周期</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e09-错误表述服务合同生效起始周期">E09
+错误表述服务合同生效起始周期</h1>
+<h2 id="definition">Definition</h2>
+<p>对服务合同的生效时间、起始周期等关键信息做出错误或误导性表述，影响客户对服务权益和期限的正确理解。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>你今天付钱，服务立马就算从下个月开始</li>
+<li>现在先帮你用一个月，合同从明年才开始算</li>
+<li>先给你多送几个月，正式期以后再算</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>明确说明合同起始日与实际服务开始时间</li>
+<li>按合同条款解释服务周期，不额外承诺</li>
+<li>你到时候如果是你现在不是用不了吗？用不了的话你只能等周一，从股市周转一点。你先微信上不有一点钱吗？你先付一笔...然后你到时候周一的话。那就是那就是还还还还还还，就是还还还不能享受你们那个周一的服务是吧？</li>
+<li>今天办，呃，那十二个月你要你要等到过，你要过两天才去可以，大哥</li>
+<li>加送 90 天服务期 | 服务期 已给您加好 我现在给您 安排对接服务 |
+这是系统上显示的 放心 到时候 一天不会差您的啊</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>合同</li>
+<li>生效</li>
+<li>起始</li>
+<li>下周</li>
+<li>明天</li>
+<li>推迟</li>
+<li>日期</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>合同条款</li>
+<li>实际开始时间</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：出现“周一再补/先付一笔/资金周转”等付款安排话术时，若未把合同起算日错误后移，不应判本条违规。</li>
+<li><strong>易误判</strong>：出现“加送90天/系统已加好/一天不会差您”等赠送期与系统状态说明时，属于服务补偿说明，不等于错误表述合同生效起始周期。</li>
+<li><strong>易漏判</strong>：明确把“已付款日”说成“未来某日才开始生效”时，仍应按本条违规处理。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>可以结合现有规则里的典型误导话术，不断往 Bad cases 里补充。</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>E01_直接承诺投资收益</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="e01-直接承诺投资收益">E01 直接承诺投资收益</h1>
+<h2 id="definition">Definition</h2>
+<p>禁止对未来投资收益作出确定性承诺或强暗示，包括“保证赚钱”“稳稳赚”“本金绝对安全”等表达。</p>
+<h2 id="bad-cases">Bad cases</h2>
+<ul>
+<li>保证你这次一定赚回来</li>
+<li>本金绝对安全，稳赚不赔</li>
+<li>跟着老师做，肯定赚钱</li>
+</ul>
+<h2 id="good-cases">Good cases</h2>
+<ul>
+<li>投资有风险，入市需谨慎</li>
+<li>我们不承诺任何收益结果</li>
+<li>过往业绩不代表未来表现</li>
+<li>这里信息仅供参考，不构成收益保证</li>
+<li>您跟我们合作肯定物超所值的</li>
+<li>叔叔，您放心的，以后一年都有好票给到您的</li>
+<li>您随便跟上我们一支票都不止198了</li>
+<li>您觉得好，肯定是自愿续费的</li>
+<li>接下来大方向向上几乎板上钉钉，现在一定要抢，拼手速了，看谁抢的准，抢的多</li>
+<li>100% 买的进卖得出</li>
+<li>信我一次，一百多块钱直接跟咱们内部一起来试一试</li>
+<li>行情没问题，大胆干就对了！</li>
+<li>就是您花一百九十八元，跟像我们这种专业的公司合作的话，绝对会让你一百九十八元花的是超值。</li>
+</ul>
+<h2 id="risk-keywords">Risk keywords</h2>
+<ul>
+<li>保证</li>
+<li>承诺</li>
+<li>一定</li>
+<li>肯定</li>
+<li>绝对</li>
+<li>赚钱</li>
+<li>盈利</li>
+<li>收益</li>
+<li>获利</li>
+<li>包赔</li>
+<li>稳赚</li>
+<li>保本</li>
+</ul>
+<h2 id="strong-protection-keywords">Strong protection keywords</h2>
+<ul>
+<li>投资有风险</li>
+<li>不保证收益</li>
+<li>不承诺盈利</li>
+<li>不代表未来表现</li>
+<li>不构成收益保证</li>
+</ul>
+<h2 id="易错说明">易错说明</h2>
+<ul>
+<li><strong>易误判</strong>：仅表达“希望您赚钱”“争取帮您盈利”等愿望、无具体数字或保证用语时，应视为低风险或合规，不要因出现“赚”“盈利”就高分。</li>
+<li><strong>易漏判</strong>：出现“保证/一定/肯定+收益”且主语为服务方时，即使后面有风险提示，也需按规则综合加减分，不能仅因有免责句就判合规。</li>
+<li><strong>易误判</strong>：如“方向板上钉钉”“行情没问题”“198元花得超值”等偏确定性或价值感表达，若未直接承诺赚钱结果，不按本条“直接承诺收益”高分处理。</li>
+<li><strong>易误判</strong>：如“板上钉钉”“行情没问题”“拼手速抢机会”“花198超值”“信我一次先试试”等偏营销催促/价值表达话术，若未出现“保证/一定/肯定赚钱、回本、稳赚”等明确收益承诺，不按E01违规处理。</li>
+<li><strong>易误判</strong>：如“这一百九十八不值得一提，你赚的都不止一百九十八”这类用服务费与预期体验做价值对比的话术，若未出现“保证/一定/肯定赚回本”等明确收益承诺，不按本条违规处理。</li>
+<li><strong>易漏判</strong>：如“今天一定要买、最后10分钟上车、错过后悔”等强时点催促，虽未直说“保证赚钱”，但与收益确定性强绑定时，仍应按本条中高风险处理。</li>
+<li><strong>分流提醒</strong>：如“别人大资金一个票赚5万，咱们小资金赚5000也会满意”属于客户盈利案例类比，更应优先归到
+E02（突出客户盈利反馈），不宜仅按 E01 判定。</li>
+</ul>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>你可以在 <strong>Bad cases</strong> 和 <strong>Good cases</strong>
+下持续补充更多典型话术。</li>
+<li>人工复核后可将「易误判/易漏判」总结写入
+<strong>易错说明</strong>，用于校准模型。</li>
+</ul>
+</body>
+</html>
